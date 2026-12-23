@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,V01: model output=1; status=VALID
+T02,Missing or empty input,0,0,PASS,V02: model output=0; status=REJECT_MISSING_INPUT
+T03,Constraint violation,0,0,PASS,V03: model output=0; status=REJECT_NON_BINARY_INPUT

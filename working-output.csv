@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,validation_status,match_expected
+T01,0,0,0,0,0,0,VALID,True
+T02,0,0,0,1,0,0,VALID,True
+T03,0,0,1,0,0,0,VALID,True
+T04,0,0,1,1,0,0,VALID,True
+T05,0,1,0,0,0,0,VALID,True
+T06,0,1,0,1,0,0,VALID,True
+T07,0,1,1,0,0,0,VALID,True
+T08,0,1,1,1,1,1,VALID,True
+T09,1,0,0,0,0,0,RESET,True
+T10,1,0,0,1,0,0,RESET,True
+T11,1,0,1,0,0,0,RESET,True
+T12,1,0,1,1,0,0,RESET,True
+T13,1,1,0,0,0,0,RESET,True
+T14,1,1,0,1,0,0,RESET,True
+T15,1,1,1,0,0,0,RESET,True
+T16,1,1,1,1,0,0,RESET,True

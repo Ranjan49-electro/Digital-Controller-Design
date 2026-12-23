@@ -1,0 +1,10 @@
+Task 01 — Logic assumptions
+
+1. reset is active-high: reset=1 forces output to 0.
+2. Reset is assumed synchronous and has priority over enable and data inputs.
+3. Inputs are assumed to be sampled on the rising edge of clk.
+4. For reset=0, output = enable AND input_a AND input_b.
+5. The supplied CSV has no clock field; clock frequency and timing constraints are unspecified.
+6. The four logic inputs are expected to be binary (0 or 1).
+7. For the two added synthetic negative tests, missing or non-binary inputs are rejected and assigned safe output 0. This is an added validation assumption, not behavior established by the original practice data.
+8. The supplied practice data contains 16 records covering all combinations of the four binary inputs.

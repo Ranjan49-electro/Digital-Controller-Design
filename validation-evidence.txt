@@ -1,0 +1,15 @@
+Validation evidence — Task 01: Specify Logic
+
+V01 | Normal valid input: reset=0, enable=1, input_a=1, input_b=1
+Expected output: 1 | Observed output: 1 | PASS
+Evidence: Direct evaluation of the specified Boolean rule.
+
+V02 | Missing input: reset=0, enable=1, input_a=1, input_b=blank
+Expected output: 0 | Observed output: 0 | PASS
+Evidence: Applied documented synthetic validation policy: reject missing input and assign safe output 0.
+
+V03 | Constraint violation: reset=0, enable=1, input_a=2, input_b=1
+Expected output: 0 | Observed output: 0 | PASS
+Evidence: Applied documented binary-input constraint and safe output 0.
+
+Note: These are logic-specification validation records, not hardware measurements or RTL simulation results.
